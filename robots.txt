@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://christevieishara4-star.github.io/media-vibe-besstudio/sitemap.xml
